@@ -60,6 +60,8 @@ fi
 alias ls='eza -l --color=always --group-directories-first --icons=auto'
 alias lh='eza --color=always --group-directories-first --icons=auto'
 
+alias pacdiff='EDITOR=nvim pacdiff --sudo'
+
 export MANROFFOPT="-c"
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 
